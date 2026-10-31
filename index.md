@@ -25,9 +25,9 @@ advised by [Aaron Potechin].
 In Fall 2026, I'm visiting the Simons Institute in Berkeley for the [Spectral Theory Beyond Graphs](https://simons.berkeley.edu/programs/spectral-theory-beyond-graphs) research program.
 
 
-My research is in theoretical computer science, with a focus on mathematically-inspired algorithm design techniques.
+My research is in theoretical computer science, with a focus on mathematical techniques for algorithm design.
 Recently I've been working on low-degree polynomial algorithms, algorithms from statistical physics,
-and the Grothendieck constant (now we know [it starts with 1.77](https://arxiv.org/abs/2610.10477)!).
+and the Grothendieck constant (now we know [it's approximately 1.77](https://arxiv.org/abs/2610.10477)).
 
 ## Some Recorded Talks
 
