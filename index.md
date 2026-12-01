@@ -41,6 +41,10 @@ and the Grothendieck constant (now we know [it's approximately 1.77](https://arx
 
 ## Research
 
+**Degree-o(n) optimality of Approximate Message Passing**  
+[Daniel Fu], Chris Jones, [Youngtak Sohn], [Alex Wein]  
+*Manuscript* [(pdf)](/assets/papers/degree-o-n-amp.pdf)
+
 **Regularity lemma for Gaussian polynomials**  
 Chris Jones  
 *Manuscript* [(pdf)](/assets/papers/gaussian-regularity-lemma.pdf)
@@ -107,7 +111,7 @@ Chris Jones, [Aaron Potechin], [Goutham Rajendran], [Madhur Tulsiani], [Jeff Xu]
 *FOCS, 2020* [(pdf)](/assets/papers/sos-sherrington-kirkpatrick.pdf) [(slides)](/assets/slides/sos-sherrington-kirkpatrick-slides.pdf) [(video)](https://www.youtube.com/watch?v=NJdysdBUlEU&ab_channel=IEEEFOCS%3AFoundationsofComputerScience)
 
 **Spherical Discrepancy Minimization and Algorithmic Lower Bounds for Covering the Sphere**  
-Chris Jones, Matt McPartlon  
+Chris Jones, [Matt McPartlon]  
 *SODA, 2020* [(pdf)](/assets/papers/spherical-discrepancy.pdf) [(slides)](/assets/slides/spherical-discrepancy-slides.pdf)
 
 ## Notes
@@ -163,3 +167,6 @@ Undergraduate senior thesis, advised by [Ryan O'Donnell].
 [Dmitriy Kunisky]: https://www.kunisky.com/
 [Giulio Malavolta]: https://sites.google.com/view/giuliomalavolta/
 [Steven Heilman]: https://www.stevenheilman.org/
+[Daniel Fu]: https://appliedmath.brown.edu/people/daniel-fu
+[Youngtak Sohn]: https://youngtaksohn.github.io/
+[Matt McPartlon]: https://www.linkedin.com/in/matthew-mcpartlon-44976588

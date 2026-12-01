@@ -35,19 +35,24 @@ To see how this kind of puzzle works, have a look at the solutions.
 It's really just a game. Type the words to the beat! 
   </div>
   <div class="column">
-<a href="https://perpendicular.institute/puzzle/pcluers/" target="_blank">
-    <img src="/assets/images/pcluers.png" style="width:100%">
+<a href="/assets/puzzle-pdfs/grid-adventure.pdf" target="_blank">
+    <img src="/assets/images/grid-adventure.png" style="width:100%">
     </a>
 <div class="minititle">
-<a href="https://perpendicular.institute/puzzle/pcluers/" target="_blank">PClueRS</a>
+<a href="/assets/puzzle-pdfs/grid-adventure.pdf" target="_blank">Grid Adventure</a>
 </div>
-A benign-looking but extremely difficult word puzzle. This puzzle is designed for a group of experts.
+Save Gridworld in this crosswording adventure.  <a href="https://2026.galacticpuzzlehunt.com/solution/grid-adventure" target="_blank">(solution)</a>
   </div>
 </div>
 
 
 
 [Galactic Puzzle Hunt](https://galacticpuzzlehunt.com)
+ - [6 7](https://2026.galacticpuzzlehunt.com/puzzle/6-7) ([solution](https://2026.galacticpuzzlehunt.com/solution/6-7))
+ - [![arrows](/assets/images/arrows-title.png)](https://2026.galacticpuzzlehunt.com/puzzle/arrows) ([solution](https://2026.galacticpuzzlehunt.com/solution/arrows))
+ - [Turtles All the Way Down](https://2025.galacticpuzzlehunt.com/round/aisle_of_crosswords) ([solution](https://2025.galacticpuzzlehunt.com/solution/turtles_all_the_way_down))
+ - [Chains](https://2025.galacticpuzzlehunt.com/round/pans_laboratory) ([solution](https://2025.galacticpuzzlehunt.com/solution/chains))
+ - [Picturini Puzzlelini](https://2025.galacticpuzzlehunt.com/round/pans_laboratory) ([solution](https://2025.galacticpuzzlehunt.com/solution/picturini_puzzlelini))
  - [Big Branch](https://2024.galacticpuzzlehunt.com/puzzle/big_branch) ([solution](https://2024.galacticpuzzlehunt.com/solution/big_branch))
  - [Make Your Own Crossword Puzzle](https://2024.galacticpuzzlehunt.com/puzzle/make_your_own_crossword_puzzle) ([solution](https://2024.galacticpuzzlehunt.com/solution/make_your_own_crossword_puzzle))
  - [Morse Code](https://2024.galacticpuzzlehunt.com/puzzle/morse_code) ([solution](https://2024.galacticpuzzlehunt.com/solution/morse_code))
@@ -57,7 +62,7 @@ A benign-looking but extremely difficult word puzzle. This puzzle is designed fo
  - [Zoomer Jumbles](https://2024.galacticpuzzlehunt.com/puzzle/zoomer_jumbles) ([solution](https://2024.galacticpuzzlehunt.com/solution/zoomer_jumbles))
  - [High Precision](https://2024.galacticpuzzlehunt.com/puzzle/high_precision) ([solution](https://2024.galacticpuzzlehunt.com/solution/high_precision))
  - [Blank Squares](https://2024.galacticpuzzlehunt.com/puzzle/blank_squares_83464965) ([solution](https://2024.galacticpuzzlehunt.com/solution/blank_squares_83464965))
-<!-- - [LELE!](https://2024.galacticpuzzlehunt.com/puzzle/lele) ([solution](https://2024.galacticpuzzlehunt.com/solution/lele)) -->  
+ - [LELE!](https://2024.galacticpuzzlehunt.com/puzzle/lele) ([solution](https://2024.galacticpuzzlehunt.com/solution/lele))
  - [Petroglyph](https://2023.galacticpuzzlehunt.com/puzzle/petroglyph) ([solution](https://2023.galacticpuzzlehunt.com/solution/petroglyph))
  - [Me, the Worm](https://2022.galacticpuzzlehunt.com/puzzle/me-the-worm) ([solution](https://2021.galacticpuzzlehunt.com/solution/me-the-worm))
  - [Not to Scale](https://2020.galacticpuzzlehunt.com/puzzle/not-to-scale) ([solution](https://2020.galacticpuzzlehunt.com/solution/not-to-scale))
@@ -74,6 +79,7 @@ A benign-looking but extremely difficult word puzzle. This puzzle is designed fo
  - [Bake Off](https://perpendicular.institute/puzzle/bake-off/) ([solution](https://perpendicular.institute/puzzle/bake-off/solution/))
  - [Squee Squee](https://perpendicular.institute/puzzle/squee-squee/) ([solution](https://perpendicular.institute/puzzle/squee-squee/solution/))
  - [🤔](https://perpendicular.institute/puzzle/%F0%9F%A4%94/) ([solution](https://perpendicular.institute/puzzle/%F0%9F%A4%94/solution/))
+- [PClueRS](https://perpendicular.institute/puzzle/pcluers/") ([solution](https://perpendicular.institute/puzzle/pcluers/solution"))
 
 [Puzzlehunt CMU](https://puzzlehunt.club.cc.cmu.edu/)
  - [Hobbyists](/assets/puzzle-pdfs/hobbyists.pdf) ([solution](/assets/puzzle-pdfs/hobbyists-solution.pdf))
