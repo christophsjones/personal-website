@@ -41,7 +41,7 @@ It's really just a game. Type the words to the beat!
 <div class="minititle">
 <a href="/assets/puzzle-pdfs/grid-adventure.pdf" target="_blank">Grid Adventure</a>
 </div>
-Save Gridworld in this crosswording adventure.  <a href="https://2026.galacticpuzzlehunt.com/solution/grid-adventure" target="_blank">(solution)</a>
+A crosswording adventure with items and a story. <a href="https://2026.galacticpuzzlehunt.com/solution/grid-adventure" target="_blank">(solution)</a>
   </div>
 </div>
 
@@ -49,7 +49,7 @@ Save Gridworld in this crosswording adventure.  <a href="https://2026.galacticpu
 
 [Galactic Puzzle Hunt](https://galacticpuzzlehunt.com)
  - [6 7](https://2026.galacticpuzzlehunt.com/puzzle/6-7) ([solution](https://2026.galacticpuzzlehunt.com/solution/6-7))
- - [![arrows](/assets/images/arrows-title.png)](https://2026.galacticpuzzlehunt.com/puzzle/arrows) ([solution](https://2026.galacticpuzzlehunt.com/solution/arrows))
+ - <a href="https://2026.galacticpuzzlehunt.com/puzzle/arrows"><img src="/assets/images/arrows-title.png" height="30px"></a> ([solution](https://2026.galacticpuzzlehunt.com/solution/arrows))
  - [Turtles All the Way Down](https://2025.galacticpuzzlehunt.com/round/aisle_of_crosswords) ([solution](https://2025.galacticpuzzlehunt.com/solution/turtles_all_the_way_down))
  - [Chains](https://2025.galacticpuzzlehunt.com/round/pans_laboratory) ([solution](https://2025.galacticpuzzlehunt.com/solution/chains))
  - [Picturini Puzzlelini](https://2025.galacticpuzzlehunt.com/round/pans_laboratory) ([solution](https://2025.galacticpuzzlehunt.com/solution/picturini_puzzlelini))
